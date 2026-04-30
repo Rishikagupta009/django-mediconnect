@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"import django; django.setup\\(\\)\")",
+      "Bash(python3:*)",
+      "Bash(pip list:*)"
+    ]
+  }
+}

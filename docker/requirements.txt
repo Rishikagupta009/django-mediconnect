@@ -1,0 +1,16 @@
+Django>=4.2,<5
+psycopg2-binary
+django-rest-framework
+django-filter
+celery[redis]
+django-cors-headers
+django-storages[boto3]
+sendgrid
+twilio
+Pillow
+# GIS
+shapely
+# Real-time
+channels
+channels-redis
+daphne
